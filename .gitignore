@@ -1,0 +1,11 @@
+﻿node_modules/
+.env
+.env.local
+dist/
+build/
+__pycache__/
+.venv/
+frontend/android/.gradle/
+frontend/android/app/build/
+.DS_Store
+Thumbs.db
